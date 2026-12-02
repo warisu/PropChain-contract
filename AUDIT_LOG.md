@@ -1,5 +1,5 @@
 # 🛡️ Automated Security & Mutation Audit Log
-Generated on: Tue Dec  1 18:19:34 UTC 2026
+Generated on: Wed Dec  2 23:34:25 UTC 2026
 ---
 ## 📦 Dependency License & Advisory Checks (cargo-deny)
 ```text
@@ -389,6 +389,10 @@ cargo-deny failed or flagged warnings
 
 [0m[0m[1m[33mCrate:    [0m async-executor
 [0m[0m[1m[33mVersion:  [0m 1.14.0
+[0m[0m[1m[33mWarning:  [0m yanked
+
+[0m[0m[1m[33mCrate:    [0m pin-project-lite
+[0m[0m[1m[33mVersion:  [0m 0.2.17
 [0m[0m[1m[33mWarning:  [0m yanked
 
 [0m[0m[1m[33mCrate:    [0m spin
